@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://b86yetf43xwpy"]
+
+[ext_resource type="Script" uid="uid://dss738uwynm6y" path="res://transition_button.gd" id="1_nklw4"]
+
+[node name="Node2D" type="Control" unique_id=808965203]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=688325646]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 1, 1, 1)
+
+[node name="Label" type="Button" parent="." unique_id=1085927122]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 23.0
+offset_top = 163.0
+offset_right = -23.0
+offset_bottom = -163.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 230
+text = "Pantalla 1"
+script = ExtResource("1_nklw4")
+scene = "res://pantalla2.tscn"
